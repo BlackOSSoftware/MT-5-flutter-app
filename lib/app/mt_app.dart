@@ -35,7 +35,7 @@ class MtApp extends StatelessWidget {
       valueListenable: mtDarkMode,
       builder: (context, isDark, _) {
         return MaterialApp(
-          title: 'MT5',
+          title: 'FP Tradess',
           debugShowCheckedModeBanner: false,
           theme: MtTheme.light,
           darkTheme: MtTheme.dark,
